@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <%- include("partials/head", { title: "Cek Khodam" }) %>
+  <style>
+    @keyframes dot-bounce {
+      0%, 80%, 100% { transform: translateY(0); opacity: 0.5; }
+      40% { transform: translateY(-4px); opacity: 1; }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes zoom-in {
+      from { transform: scale(0.85); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+    .dot { animation: dot-bounce 1.2s ease-in-out infinite; }
+    .animate-float { animation: float 2.5s ease-in-out infinite; }
+    .animate-zoom-in { animation: zoom-in 0.4s ease-out both; }
+
+    .input-dark {
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.06);
+      transition: all .2s ease;
+    }
+    .input-dark:focus {
+      border-color: rgba(168,85,247,0.7);
+      box-shadow: 0 0 0 2px rgba(168,85,247,0.25), inset 0 1px 0 rgba(255,255,255,0.08);
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+    }
+    .input-dark::placeholder { color: rgba(255,255,255,0.35); }
+
+    .btn-purple {
+      background: linear-gradient(180deg, #a855f7, #7e22ce);
+      transition: background .15s ease;
+    }
+    .btn-purple:hover { background: linear-gradient(180deg, #c084fc, #9333ea); }
+    .btn-purple:active { background: linear-gradient(180deg, #9333ea, #6b21a8); }
+
+    .card-dark {
+      background: linear-gradient(180deg, #171717, #0f0f0f);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.04);
+    }
+
+    .mac-dot { width: 9px; height: 9px; border-radius: 9999px; }
+  </style>
+</head>
+<body class="font-sans text-white min-h-screen bg-neutral-950 antialiased">
+
+  <div class="max-w-4xl mx-auto px-3 sm:px-4 pt-3 pb-4">
+    <%- include("partials/nav", { active: "cek" }) %>
+
+    <div class="card-dark rounded-2xl overflow-hidden flex flex-col relative mx-auto w-full sm:max-w-2xl" style="min-height: 320px;">
+
+      <div class="flex items-center justify-between px-4 pt-2 pb-0 shrink-0">
+        <p class="text-xs text-purple-300 font-semibold tracking-wide">Cek Khodam Kamu!</p>
+        <div class="flex items-center gap-1.5">
+          <span class="mac-dot bg-red-500/80"></span>
+          <span class="mac-dot bg-yellow-400/80"></span>
+          <span class="mac-dot bg-green-500/80"></span>
+        </div>
+      </div>
+
+      <div id="mode-form" class="flex-1 flex flex-col min-h-0">
+        <div class="flex-1 flex items-center justify-center px-3 overflow-hidden">
+          <div class="w-40 h-40 flex items-center justify-center">
+            <img src="/img/result.avif" alt="Khodam" class="w-full h-full object-contain scale-125" />
+          </div>
+        </div>
+
+        <div class="px-4 pb-3 shrink-0">
+          <form id="form-cek" class="flex gap-2 items-stretch">
+            <input id="input-nama" type="text" placeholder="Masukkan nama kamu"
+                   class="input-dark flex-1 min-w-0 px-4 py-2.5 rounded-xl text-white text-sm font-sans" />
+            <button type="submit"
+                    class="btn-purple px-4 py-2.5 rounded-xl text-white text-sm font-semibold whitespace-nowrap shrink-0">
+              Terawang!
+            </button>
+          </form>
+          <p id="error-cek" class="mt-2 text-red-400 text-xs text-center hidden"></p>
+        </div>
+      </div>
+
+      <div id="mode-loading" class="flex-1 flex flex-col min-h-0 hidden">
+        <div class="flex-1 flex flex-col items-center justify-center px-3 overflow-hidden">
+          <div class="w-40 h-40 flex items-center justify-center mb-1">
+            <img src="/gif/loading.webp" alt="Loading" class="w-full h-full object-contain" />
+          </div>
+          <p id="loading-text" class="mt-1 text-xs text-purple-200 font-medium text-center">
+            Mencari khodam<span class="dot" style="animation-delay: 0s">.</span><span class="dot" style="animation-delay: 0.15s">.</span><span class="dot" style="animation-delay: 0.3s">.</span>
+          </p>
+        </div>
+      </div>
+
+      <div id="mode-hasil" class="flex-1 flex flex-col min-h-0 hidden">
+        <div class="flex-1 flex flex-col items-center justify-center px-3 overflow-hidden">
+          <div class="w-40 h-40 flex items-center justify-center mb-1 animate-zoom-in">
+            <img id="hasil-gambar" src="/img/result.avif" alt="Khodam"
+                 class="w-full h-full object-contain animate-float scale-125" />
+          </div>
+          <p class="text-[10px] text-purple-300 uppercase tracking-widest mb-0.5">Khodam Kamu</p>
+          <p id="hasil-khodam" class="text-lg font-extrabold text-center leading-tight w-full break-words uppercase"></p>
+        </div>
+        <div class="px-4 pb-3 shrink-0">
+          <div class="bg-black/40 rounded-lg p-2.5 mb-2 border border-white/5">
+            <p class="text-[10px] text-purple-200 mb-1 uppercase tracking-widest">Arti</p>
+            <p id="hasil-arti" class="text-xs text-gray-200 leading-relaxed"></p>
+          </div>
+          <div class="flex flex-col gap-2">
+            <div class="bg-green-500/10 border border-green-500/20 rounded-lg p-2.5">
+              <p class="text-[10px] text-green-300 mb-1 uppercase tracking-widest">Kelebihan</p>
+              <p id="hasil-kelebihan" class="text-xs text-gray-200 leading-relaxed"></p>
+            </div>
+            <div class="bg-red-500/10 border border-red-500/20 rounded-lg p-2.5">
+              <p class="text-[10px] text-red-300 mb-1 uppercase tracking-widest">Kekurangan</p>
+              <p id="hasil-kekurangan" class="text-xs text-gray-200 leading-relaxed"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <%- include("partials/footer") %>
+
+  <script>
+    const loadingTexts = [
+      "Mencari khodam",
+      "Membaca aura kamu",
+      "Memanggil khodam dari alam lain",
+      "Menyaring khodam yang cocok",
+      "Menangkap khodam",
+      "Khodam ditemukan",
+    ];
+
+    const modeForm = document.getElementById("mode-form");
+    const modeLoading = document.getElementById("mode-loading");
+    const modeHasil = document.getElementById("mode-hasil");
+
+    let loadingInterval;
+
+    function showMode(mode) {
+      modeForm.classList.add("hidden");
+      modeLoading.classList.add("hidden");
+      modeHasil.classList.add("hidden");
+      if (mode === "form") modeForm.classList.remove("hidden");
+      if (mode === "loading") modeLoading.classList.remove("hidden");
+      if (mode === "hasil") modeHasil.classList.remove("hidden");
+    }
+
+    function renderLoadingText(text) {
+      return (
+        text +
+        '<span class="dot" style="animation-delay: 0s">.</span>' +
+        '<span class="dot" style="animation-delay: 0.15s">.</span>' +
+        '<span class="dot" style="animation-delay: 0.3s">.</span>'
+      );
+    }
+
+    function startLoading() {
+      showMode("loading");
+      const loadingTextEl = document.getElementById("loading-text");
+      let i = 0;
+      loadingTextEl.innerHTML = renderLoadingText(loadingTexts[0]);
+      loadingInterval = setInterval(() => {
+        i = (i + 1) % loadingTexts.length;
+        loadingTextEl.innerHTML = renderLoadingText(loadingTexts[i]);
+      }, 1200);
+    }
+
+    function stopLoading() {
+      clearInterval(loadingInterval);
+    }
+
+    document.getElementById("form-cek").onsubmit = async (e) => {
+      e.preventDefault();
+      const nama = document.getElementById("input-nama").value;
+      const errorEl = document.getElementById("error-cek");
+      errorEl.classList.add("hidden");
+
+      if (!nama.trim()) {
+        errorEl.textContent = "Nama wajib diisi!";
+        errorEl.classList.remove("hidden");
+        return;
+      }
+
+      startLoading();
+
+      try {
+        const res = await fetch(`/api/khodam?nama=${encodeURIComponent(nama)}`);
+        const data = await res.json();
+
+        await new Promise((r) => setTimeout(r, 7200));
+
+        stopLoading();
+
+        if (!data.success) {
+          showMode("form");
+          errorEl.textContent = data.message || "Gagal cek khodam";
+          errorEl.classList.remove("hidden");
+          return;
+        }
+
+        document.getElementById("hasil-khodam").textContent = data.data.khodam;
+        document.getElementById("hasil-arti").textContent = data.data.arti;
+        document.getElementById("hasil-kelebihan").textContent = data.data.kelebihan || "-";
+        document.getElementById("hasil-kekurangan").textContent = data.data.kekurangan || "-";
+        document.getElementById("hasil-gambar").src = data.data.gambar;
+        showMode("hasil");
+      } catch (err) {
+        stopLoading();
+        showMode("form");
+        errorEl.textContent = "Terjadi kesalahan, coba lagi.";
+        errorEl.classList.remove("hidden");
+      }
+    };
+
+    document.getElementById("btn-ulang").onclick = () => {
+      document.getElementById("input-nama").value = "";
+      showMode("form");
+    };
+  </script>
+</body>
+</html>

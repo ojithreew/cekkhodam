@@ -1,0 +1,804 @@
+{
+  "khodam": [
+    {
+      "id": 1,
+      "nama": "Kucing Oren",
+      "arti": "Selalu lapar tapi tidak pernah gemuk, hobi menatap langit sambil mikir.",
+      "icon": "fa-cat",
+      "kelebihan": "Selalu bersemangat cari makan, tidak pernah kehabisan ide iseng, dan jago menikmati hidup santai.",
+      "kekurangan": "Gampang teralihkan, fokusnya kayak sinyal hilang, dan sering lupa waktu karena terlalu asyik menatap langit."
+    },
+    {
+      "id": 2,
+      "nama": "Cemilan Hilang",
+      "arti": "Kuat menjamin makanan di kulkas selalu berkurang tanpa pelaku yang jelas.",
+      "icon": "fa-cookie-bite",
+      "kelebihan": "Bikin rumah selalu penuh misteri, melatih kepekaan stok makanan, dan mengajarkan pentingnya stok cadangan.",
+      "kekurangan": "Bikin frustrasi karena tidak ada tersangka, memicu curiga antar penghuni rumah, dan dompet cepat tipis tanpa bukti."
+    },
+    {
+      "id": 3,
+      "nama": "Kipas Angin",
+      "arti": "Setia menemani saat panas, tapi kabur saat listrik mati.",
+      "icon": "fa-fan",
+      "kelebihan": "Andalan saat cuaca panas, hemat listrik, dan suaranya menenangkan untuk tidur.",
+      "kekurangan": "Kabur tepat saat listrik mati, berisik di malam hari, dan cepat berdebu kalau tidak dimandikan."
+    },
+    {
+      "id": 4,
+      "nama": "Bantal Guling",
+      "arti": "Teman setia tidur, kadang jatuh sendiri tanpa sebab.",
+      "icon": "fa-bed",
+      "kelebihan": "Selalu ada untuk dipeluk, bikin tidur lebih nyenyak, dan setia menemani sampai pagi.",
+      "kekurangan": "Sering jatuh tanpa sebab, cepat kotor, dan kadang hilang di balik selimut tanpa pamit."
+    },
+    {
+      "id": 5,
+      "nama": "Baterai 1%",
+      "arti": "Selalu bertahan sampai akhir, meski sudah mau mati.",
+      "icon": "fa-battery-quarter",
+      "kelebihan": "Mengajarkan ketangguhan di kondisi kritis, bikin kita menghargai waktu, dan selalu memberi kejutan bertahan lebih lama.",
+      "kekurangan": "Bikin panik saat tiba-tiba mati, tidak bisa diandalkan untuk tugas penting, dan sering bikin frustrasi."
+    },
+    {
+      "id": 6,
+      "nama": "WiFi Lemot",
+      "arti": "Hadir saat sinyal bagus, menghilang saat video penting buffering.",
+      "icon": "fa-wifi",
+      "kelebihan": "Mengajarkan sabar, bikin kita lebih menghargai koneksi cepat, dan kadang memberi alasan istirahat sejenak.",
+      "kekurangan": "Bikin emosi saat buffering, tidak bisa diandalkan untuk meeting penting, dan sering bikin video call terputus."
+    },
+    {
+      "id": 7,
+      "nama": "Kucing Garong",
+      "arti": "Pintar nyari makan, tapi selalu pura-pura tidak kenal.",
+      "icon": "fa-cat",
+      "kelebihan": "Mandiri, pintar beradaptasi, dan tidak pernah kelaparan.",
+      "kekurangan": "Tidak bisa dipegang, suka mencuri makanan, dan pura-pura tidak kenal meski sudah dikasih makan."
+    },
+    {
+      "id": 8,
+      "nama": "Es Teh Manis",
+      "arti": "Penyelamat dahaga, tapi bikin perut kembung kalau kebanyakan.",
+      "icon": "fa-glass-water",
+      "kelebihan": "Segar, murah, dan cocok untuk segala suasana.",
+      "kekurangan": "Bikin kembung, gula tinggi, dan tidak baik diminum terlalu sering."
+    },
+    {
+      "id": 9,
+      "nama": "Dompet Tipis",
+      "arti": "Mampu membuat uang cepat hilang tanpa jejak.",
+      "icon": "fa-wallet",
+      "kelebihan": "Mengajarkan hidup hemat, bikin lebih bijak belanja, dan memaksa kreatif cari penghasilan.",
+      "kekurangan": "Bikin stres, sering gagal bayar, dan tidak bisa diandalkan untuk keadaan darurat."
+    },
+    {
+      "id": 10,
+      "nama": "Alarm Tertunda",
+      "arti": "Suka tidur 5 menit lagi, tapi 5 menitnya jadi 2 jam.",
+      "icon": "fa-clock",
+      "kelebihan": "Memberi tidur ekstra yang nikmat, bikin bangun lebih segar, dan mengajarkan manajemen waktu.",
+      "kekurangan": "Bikin sering telat, merusak jadwal, dan bikin menyesal setelah bangun."
+    },
+    {
+      "id": 11,
+      "nama": "Mie Instan",
+      "arti": "Juru selamat di jam 12 malam, meski bikin haus.",
+      "icon": "fa-bowl-food",
+      "kelebihan": "Cepat, murah, enak, dan selalu ada saat darurat.",
+      "kekurangan": "Bikin haus, tidak sehat, dan sering bikin ketagihan."
+    },
+    {
+      "id": 12,
+      "nama": "Chat Dibaca",
+      "arti": "Pintar bikin orang menunggu balasan selamanya.",
+      "icon": "fa-comments",
+      "kelebihan": "Mengajarkan sabar, bikin kita menghargai balasan cepat, dan kadang bikin penasaran.",
+      "kekurangan": "Bikin kesal, tidak sopan, dan sering bikin hubungan renggang."
+    },
+    {
+      "id": 13,
+      "nama": "Sinyal Hilang",
+      "arti": "Ahli menghilang tepat saat ditelpon penting.",
+      "icon": "fa-signal",
+      "kelebihan": "Mengajarkan ketenangan saat tidak bisa dihubungi, bikin lebih mandiri, dan kadang memberi ketenangan.",
+      "kekurangan": "Bikin panik, tidak bisa diandalkan, dan sering bikin kesalahpahaman."
+    },
+    {
+      "id": 14,
+      "nama": "Ayam Tetangga",
+      "arti": "Berkokok tepat saat kita tidur nyenyak.",
+      "icon": "fa-dove",
+      "kelebihan": "Bikin bangun lebih pagi, mengajarkan disiplin, dan jadi alarm alami.",
+      "kekurangan": "Bikin kesal, merusak tidur, dan tidak bisa diatur."
+    },
+    {
+      "id": 15,
+      "nama": "Baju Numpuk",
+      "arti": "Mampu menumpuk cucian sampai gunung tanpa rasa dosa.",
+      "icon": "fa-shirt",
+      "kelebihan": "Mengajarkan pentingnya mencuci, bikin lebih menghargai pakaian bersih, dan kadang bikin kreatif cari baju.",
+      "kekurangan": "Bikin malas, menumpuk bau, dan panik saat butuh baju bersih."
+    },
+    {
+      "id": 16,
+      "nama": "Kulkas Kosong",
+      "arti": "Selalu ada saat dibuka, tapi isinya cuma angin.",
+      "icon": "fa-snowflake",
+      "kelebihan": "Mengajarkan pentingnya stok makanan, bikin lebih bijak belanja, dan kadang bikin kreatif masak.",
+      "kekurangan": "Bikin kecewa, sering bikin lapar, dan tidak bisa diandalkan."
+    },
+    {
+      "id": 17,
+      "nama": "Kunci Hilang",
+      "arti": "Suka bersembunyi di tempat paling tidak terduga.",
+      "icon": "fa-key",
+      "kelebihan": "Melatih ketelitian, bikin lebih rapi, dan kadang bikin ketemu barang lain yang hilang.",
+      "kekurangan": "Bikin panik, sering bikin telat, dan bikin stres."
+    },
+    {
+      "id": 18,
+      "nama": "Baterai HP",
+      "arti": "Cepat habis saat dipakai, lambat penuh saat dicas.",
+      "icon": "fa-battery-full",
+      "kelebihan": "Mengajarkan pentingnya mengisi ulang energi, bikin lebih bijak pakai HP, dan kadang bikin istirahat.",
+      "kekurangan": "Bikin panik saat lowbat, tidak bisa diandalkan, dan sering mati di waktu penting."
+    },
+    {
+      "id": 19,
+      "nama": "Kucing Tetangga",
+      "arti": "Datang saat ada makanan, kabur saat diajak main.",
+      "icon": "fa-cat",
+      "kelebihan": "Bikin rumah lebih ramai, mengajarkan berbagi, dan kadang bikin senang.",
+      "kekurangan": "Tidak bisa dipegang, suka mencuri makanan, dan sering bikin jengkel."
+    },
+    {
+      "id": 20,
+      "nama": "Jajan Online",
+      "arti": "Ahli checkout barang tengah malam tanpa pikir panjang.",
+      "icon": "fa-cart-shopping",
+      "kelebihan": "Bikin senang, cepat, dan banyak promo.",
+      "kekurangan": "Bikin dompet tipis, sering beli barang tidak perlu, dan bikin penyesalan."
+    },
+    {
+      "id": 21,
+      "nama": "Sendok Hilang",
+      "arti": "Selalu hilang satu, padahal tidak ada yang membuang.",
+      "icon": "fa-utensils",
+      "kelebihan": "Mengajarkan pentingnya merapikan barang, bikin lebih teliti, dan kadang bikin ketemu sendok lain.",
+      "kekurangan": "Bikin kesal, sering bikin tidak bisa makan, dan tidak ada yang tahu keberadaannya."
+    },
+    {
+      "id": 22,
+      "nama": "Tutup Botol",
+      "arti": "Suka menggelinding ke kolong meja saat sedang dibutuhkan.",
+      "icon": "fa-bottle-water",
+      "kelebihan": "Mengajarkan sabar, bikin lebih teliti, dan kadang bikin olahraga kecil.",
+      "kekurangan": "Bikin kesal, sering hilang, dan bikin minuman tumpah."
+    },
+    {
+      "id": 23,
+      "nama": "Remote TV",
+      "arti": "Pindah tempat sendiri, sering ditemukan di bawah bantal.",
+      "icon": "fa-tv",
+      "kelebihan": "Mengajarkan pentingnya merapikan barang, bikin lebih teliti, dan kadang bikin ketemu barang lain.",
+      "kekurangan": "Bikin panik, sering hilang, dan bikin tidak bisa ganti channel."
+    },
+    {
+      "id": 24,
+      "nama": "Kucing Pincang",
+      "arti": "Pura-pura pincang saat minta makan, lari kencang setelah kenyang.",
+      "icon": "fa-cat",
+      "kelebihan": "Pintar akting, kreatif cari perhatian, dan bikin kasihan.",
+      "kekurangan": "Suka berbohong, tidak bisa dipercaya, dan bikin kesal setelah ketahuan."
+    },
+    {
+      "id": 25,
+      "nama": "Payung Tertinggal",
+      "arti": "Selalu ketinggalan di tempat makan, baru sadar di rumah.",
+      "icon": "fa-umbrella",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli payung baru.",
+      "kekurangan": "Bikin kesal, sering hilang, dan bikin basah saat hujan."
+    },
+    {
+      "id": 26,
+      "nama": "Helm Hilang",
+      "arti": "Suka menghilang di parkiran, muncul lagi saat sudah beli baru.",
+      "icon": "fa-helmet-safety",
+      "kelebihan": "Mengajarkan pentingnya menjaga barang, bikin lebih teliti, dan kadang bikin beli helm baru.",
+      "kekurangan": "Bikin panik, sering hilang, dan bikin rugi."
+    },
+    {
+      "id": 27,
+      "nama": "Kasur Empuk",
+      "arti": "Mampu menahan orang bangun meski alarm sudah bunyi 5 kali.",
+      "icon": "fa-bed",
+      "kelebihan": "Bikin tidur nyenyak, nyaman, dan bikin bangun lebih segar.",
+      "kekurangan": "Bikin malas bangun, sering bikin telat, dan bikin ketagihan."
+    },
+    {
+      "id": 28,
+      "nama": "Sandal Jepit",
+      "arti": "Setia menemani, tapi patah tepat saat mau jalan jauh.",
+      "icon": "fa-shoe-prints",
+      "kelebihan": "Ringan, murah, dan nyaman dipakai sehari-hari.",
+      "kekurangan": "Gampang patah, tidak cocok untuk jalan jauh, dan bikin nyeri kaki."
+    },
+    {
+      "id": 29,
+      "nama": "Air Minum",
+      "arti": "Selalu dibawa, tapi selalu lupa diminum sampai hangat.",
+      "icon": "fa-glass-water",
+      "kelebihan": "Mengajarkan pentingnya hidrasi, bikin lebih sehat, dan selalu ada saat darurat.",
+      "kekurangan": "Sering lupa diminum, bikin hangat, dan tidak segar lagi."
+    },
+    {
+      "id": 30,
+      "nama": "Tisu Meja",
+      "arti": "Selalu ada saat dibutuhkan, tapi habis saat paling dibutuhkan.",
+      "icon": "fa-toilet-paper",
+      "kelebihan": "Selalu ada untuk kebutuhan mendadak, murah, dan praktis.",
+      "kekurangan": "Sering habis saat dibutuhkan, tidak bisa diandalkan, dan bikin kesal."
+    },
+    {
+      "id": 31,
+      "nama": "Kucing Gemuk",
+      "arti": "Ahli rebahan di depan pintu, bikin orang tersandung.",
+      "icon": "fa-cat",
+      "kelebihan": "Lucu, menggemaskan, dan bikin rumah lebih hangat.",
+      "kekurangan": "Bikin tersandung, menghalangi jalan, dan bikin repot."
+    },
+    {
+      "id": 32,
+      "nama": "Nasi Hangat",
+      "arti": "Penyelamat semua masalah, tapi bikin ngantuk setelah makan.",
+      "icon": "fa-bowl-rice",
+      "kelebihan": "Enak, murah, dan cocok dengan apa saja.",
+      "kekurangan": "Bikin ngantuk, bikin kenyang berlebihan, dan tidak baik dikonsumsi berlebihan."
+    },
+    {
+      "id": 33,
+      "nama": "Sambal Terasi",
+      "arti": "Bikin makan lahap, tapi bikin perut panas seharian.",
+      "icon": "fa-pepper-hot",
+      "kelebihan": "Bikin makan lebih enak, menambah selera, dan bikin ketagihan.",
+      "kekurangan": "Bikin perut panas, tidak baik untuk lambung, dan bikin bau mulut."
+    },
+    {
+      "id": 34,
+      "nama": "Kopi Pagi",
+      "arti": "Teman setia bangun tidur, tapi bikin jantung deg-degan.",
+      "icon": "fa-mug-hot",
+      "kelebihan": "Bikin melek, menambah semangat, dan cocok untuk memulai hari.",
+      "kekurangan": "Bikin jantung deg-degan, tidak baik untuk lambung, dan bikin ketagihan."
+    },
+    {
+      "id": 35,
+      "nama": "Roti Tawar",
+      "arti": "Selalu ada di kulkas, tapi tidak ada yang mau makan.",
+      "icon": "fa-bread-slice",
+      "kelebihan": "Murah, praktis, dan cocok dengan apa saja.",
+      "kekurangan": "Bosan, sering tidak ada yang mau makan, dan cepat basi."
+    },
+    {
+      "id": 36,
+      "nama": "Telur Ceplok",
+      "arti": "Juru selamat saat malas masak, cocok dengan apa saja.",
+      "icon": "fa-egg",
+      "kelebihan": "Cepat, murah, dan cocok dengan apa saja.",
+      "kekurangan": "Bikin kolesterol, tidak sehat jika berlebihan, dan bikin bau."
+    },
+    {
+      "id": 37,
+      "nama": "Indomie Goreng",
+      "arti": "Makanan paling setia di akhir bulan, bikin kenyang dan bahagia.",
+      "icon": "fa-bowl-food",
+      "kelebihan": "Murah, enak, cepat, dan selalu ada.",
+      "kekurangan": "Tidak sehat, bikin haus, dan sering bikin ketagihan."
+    },
+    {
+      "id": 38,
+      "nama": "Kerupuk",
+      "arti": "Teman makan yang berisik, tapi bikin ketagihan.",
+      "icon": "fa-cookie",
+      "kelebihan": "Renyah, enak, dan bikin makan lebih lahap.",
+      "kekurangan": "Berisik, bikin haus, dan tidak sehat."
+    },
+    {
+      "id": 39,
+      "nama": "Pisang Goreng",
+      "arti": "Camilan sore paling dicari, habis sebelum dingin.",
+      "icon": "fa-banana",
+      "kelebihan": "Enak, murah, dan cocok untuk camilan sore.",
+      "kekurangan": "Cepat habis, bikin kolesterol, dan tidak sehat jika berlebihan."
+    },
+    {
+      "id": 40,
+      "nama": "Es Kelapa",
+      "arti": "Penyelamat siang bolong, bikin segar sampai sore.",
+      "icon": "fa-glass-water",
+      "kelebihan": "Segar, alami, dan cocok untuk cuaca panas.",
+      "kekurangan": "Bikin kembung, tidak baik untuk lambung, dan cepat habis."
+    },
+    {
+      "id": 41,
+      "nama": "Bakso Urat",
+      "arti": "Selalu bikin rindu, apalagi kalau kuahnya panas.",
+      "icon": "fa-bowl-food",
+      "kelebihan": "Enak, mengenyangkan, dan cocok untuk segala suasana.",
+      "kekurangan": "Bikin kolesterol, tidak sehat jika berlebihan, dan bikin ketagihan."
+    },
+    {
+      "id": 42,
+      "nama": "Sate Ayam",
+      "arti": "Bau bakaran bikin tetangga ikut lapar.",
+      "icon": "fa-fire",
+      "kelebihan": "Enak, bau menggoda, dan cocok untuk makan malam.",
+      "kekurangan": "Bikin tetangga iri, tidak sehat jika berlebihan, dan bikin bau."
+    },
+    {
+      "id": 43,
+      "nama": "Martabak Manis",
+      "arti": "Cocok dimakan malam, bikin kenyang dan menyesal.",
+      "icon": "fa-cookie",
+      "kelebihan": "Enak, manis, dan cocok untuk makan malam.",
+      "kekurangan": "Bikin kenyang berlebihan, tidak sehat, dan bikin menyesal."
+    },
+    {
+      "id": 44,
+      "nama": "Seblak",
+      "arti": "Pedasnya bikin nangis, tapi tetap mau makan lagi.",
+      "icon": "fa-pepper-hot",
+      "kelebihan": "Pedas, enak, dan bikin ketagihan.",
+      "kekurangan": "Bikin nangis, tidak baik untuk lambung, dan bikin sakit perut."
+    },
+    {
+      "id": 45,
+      "nama": "Cilok",
+      "arti": "Camilan murah meriah, selalu bikin rindu masa sekolah.",
+      "icon": "fa-cookie-bite",
+      "kelebihan": "Murah, enak, dan bikin nostalgia.",
+      "kekurangan": "Tidak sehat, bikin ketagihan, dan sering tidak higienis."
+    },
+    {
+      "id": 46,
+      "nama": "Cireng",
+      "arti": "Renyah di luar, kenyal di dalam, bikin ketagihan.",
+      "icon": "fa-cookie",
+      "kelebihan": "Renyah, enak, dan cocok untuk camilan.",
+      "kekurangan": "Bikin ketagihan, tidak sehat, dan bikin haus."
+    },
+    {
+      "id": 47,
+      "nama": "Bajigur",
+      "arti": "Minuman hangat saat hujan, bikin hati tenang.",
+      "icon": "fa-mug-hot",
+      "kelebihan": "Hangat, manis, dan bikin hati tenang.",
+      "kekurangan": "Manis berlebihan, tidak baik untuk diabetes, dan bikin ketagihan."
+    },
+    {
+      "id": 48,
+      "nama": "Wedang Jahe",
+      "arti": "Penolak angin setia, meski rasanya bikin meringis.",
+      "icon": "fa-mug-hot",
+      "kelebihan": "Menghangatkan badan, menolak angin, dan bikin sehat.",
+      "kekurangan": "Rasanya pedas, bikin meringis, dan tidak cocok untuk semua orang."
+    },
+    {
+      "id": 49,
+      "nama": "Kucing Putih",
+      "arti": "Suka duduk di atas motor, bikin jok penuh bulu.",
+      "icon": "fa-cat",
+      "kelebihan": "Lucu, menggemaskan, dan bikin motor lebih menarik.",
+      "kekurangan": "Bikin jok kotor, bulunya beterbangan, dan bikin repot."
+    },
+    {
+      "id": 50,
+      "nama": "Anjing Tetangga",
+      "arti": "Gonggongnya keras, tapi kalau didekati malah kabur.",
+      "icon": "fa-dog",
+      "kelebihan": "Bikin rumah lebih aman, suaranya keras, dan setia.",
+      "kekurangan": "Bikin bising, sering kabur, dan tidak bisa dipegang."
+    },
+    {
+      "id": 51,
+      "nama": "Burung Pipit",
+      "arti": "Datang pagi hari, ngobrol sendiri di atas pohon.",
+      "icon": "fa-dove",
+      "kelebihan": "Bikin pagi lebih ceria, suaranya merdu, dan bikin suasana alami.",
+      "kekurangan": "Bikin bising, sering berisik, dan tidak bisa diatur."
+    },
+    {
+      "id": 52,
+      "nama": "Cicak Dinding",
+      "arti": "Setia di sudut ruangan, kadang bunyi saat malam.",
+      "icon": "fa-lizard",
+      "kelebihan": "Membantu mengurangi nyamuk, setia di sudut, dan tidak mengganggu.",
+      "kekurangan": "Bikin kaget saat bunyi, kadang jatuh, dan bikin geli."
+    },
+    {
+      "id": 53,
+      "nama": "Nyamuk Malam",
+      "arti": "Selalu datang saat mau tidur, bunyinya bikin kesal.",
+      "icon": "fa-mosquito",
+      "kelebihan": "Mengajarkan sabar, bikin lebih waspada, dan kadang bikin bangun.",
+      "kekurangan": "Bikin kesal, bikin gatal, dan bikin tidak bisa tidur."
+    },
+    {
+      "id": 54,
+      "nama": "Lalat Dapur",
+      "arti": "Suka hinggap di makanan, tapi susah ditangkap.",
+      "icon": "fa-bug",
+      "kelebihan": "Bikin lebih menjaga kebersihan, cepat, dan lincah.",
+      "kekurangan": "Bikin jijik, susah ditangkap, dan bikin makanan kotor."
+    },
+    {
+      "id": 55,
+      "nama": "Semut Gula",
+      "arti": "Cepat datang kalau ada makanan manis, berbaris rapi.",
+      "icon": "fa-bug",
+      "kelebihan": "Rapi, disiplin, dan cepat datang.",
+      "kekurangan": "Bikin jijik, susah dihilangkan, dan bikin makanan kotor."
+    },
+    {
+      "id": 56,
+      "nama": "Kecoak Kabur",
+      "arti": "Muncul tiba-tiba, bikin kaget, lalu hilang entah ke mana.",
+      "icon": "fa-bug",
+      "kelebihan": "Cepat, lincah, dan pintar bersembunyi.",
+      "kekurangan": "Bikin kaget, bikin jijik, dan susah ditangkap."
+    },
+    {
+      "id": 57,
+      "nama": "Kipas Tidur",
+      "arti": "Suaranya bikin ngantuk, tapi kalau mati langsung gerah.",
+      "icon": "fa-fan",
+      "kelebihan": "Bikin tidur nyenyak, suaranya menenangkan, dan bikin sejuk.",
+      "kekurangan": "Bikin gerah saat mati, berisik, dan cepat berdebu."
+    },
+    {
+      "id": 58,
+      "nama": "Selimut Tebal",
+      "arti": "Teman setia saat dingin, tapi bikin malas bangun.",
+      "icon": "fa-bed",
+      "kelebihan": "Bikin hangat, nyaman, dan bikin tidur nyenyak.",
+      "kekurangan": "Bikin malas bangun, bikin gerah, dan bikin ketagihan."
+    },
+    {
+      "id": 59,
+      "nama": "Kaos Kesayangan",
+      "arti": "Selalu dipakai walau sudah lusuh, bikin nyaman.",
+      "icon": "fa-shirt",
+      "kelebihan": "Nyaman, setia, dan bikin percaya diri.",
+      "kekurangan": "Lusuh, tidak cocok untuk acara formal, dan bikin malu."
+    },
+    {
+      "id": 60,
+      "nama": "Celana Pendek",
+      "arti": "Pilihan utama di rumah, bikin gerah kalau keluar.",
+      "icon": "fa-socks",
+      "kelebihan": "Nyaman, santai, dan cocok di rumah.",
+      "kekurangan": "Bikin gerah, tidak cocok untuk keluar, dan bikin malu."
+    },
+    {
+      "id": 61,
+      "nama": "Topi Hilang",
+      "arti": "Suka ketinggalan di kursi, baru sadar di jalan.",
+      "icon": "fa-hat-cowboy",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli topi baru.",
+      "kekurangan": "Bikin kesal, sering hilang, dan bikin panas."
+    },
+    {
+      "id": 62,
+      "nama": "Jaket Tertinggal",
+      "arti": "Selalu ketinggalan di tempat umum, bikin panik.",
+      "icon": "fa-shirt",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli jaket baru.",
+      "kekurangan": "Bikin panik, sering hilang, dan bikin kedinginan."
+    },
+    {
+      "id": 63,
+      "nama": "Sepatu Basah",
+      "arti": "Kena hujan tepat saat mau keluar rumah.",
+      "icon": "fa-shoe-prints",
+      "kelebihan": "Mengajarkan pentingnya cek cuaca, bikin lebih siap, dan kadang bikin beli sepatu baru.",
+      "kekurangan": "Bikin kesal, bikin tidak nyaman, dan bikin bau."
+    },
+    {
+      "id": 64,
+      "nama": "Payung Bocor",
+      "arti": "Dibawa saat hujan, tapi tetap basah kuyup.",
+      "icon": "fa-umbrella",
+      "kelebihan": "Mengajarkan pentingnya cek barang, bikin lebih teliti, dan kadang bikin beli payung baru.",
+      "kekurangan": "Bikin basah, tidak berguna, dan bikin kesal."
+    },
+    {
+      "id": 65,
+      "nama": "Jas Hujan",
+      "arti": "Selalu ada di tas, tapi lupa dibawa saat hujan.",
+      "icon": "fa-cloud-rain",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli jas hujan baru.",
+      "kekurangan": "Sering lupa dibawa, tidak berguna saat hujan, dan bikin basah."
+    },
+    {
+      "id": 66,
+      "nama": "Masker Wajah",
+      "arti": "Selalu dibawa, tapi sering lupa dipakai.",
+      "icon": "fa-mask-face",
+      "kelebihan": "Mengajarkan pentingnya kesehatan, bikin lebih teliti, dan selalu ada saat darurat.",
+      "kekurangan": "Sering lupa dipakai, tidak berguna saat dibutuhkan, dan bikin sesak."
+    },
+    {
+      "id": 67,
+      "nama": "Hand Sanitizer",
+      "arti": "Setia di tas, tapi jarang dipakai.",
+      "icon": "fa-pump-medical",
+      "kelebihan": "Mengajarkan pentingnya kebersihan, selalu ada saat darurat, dan praktis.",
+      "kekurangan": "Sering lupa dipakai, tidak berguna saat dibutuhkan, dan bikin kering."
+    },
+    {
+      "id": 68,
+      "nama": "Tumbler",
+      "arti": "Selalu dibawa, tapi isinya sering lupa diisi.",
+      "icon": "fa-bottle-water",
+      "kelebihan": "Mengajarkan pentingnya hidrasi, selalu ada saat darurat, dan ramah lingkungan.",
+      "kekurangan": "Sering lupa diisi, tidak berguna saat haus, dan bikin repot."
+    },
+    {
+      "id": 69,
+      "nama": "Dompet Ketinggalan",
+      "arti": "Suka tertinggal di meja, bikin panik setengah mati.",
+      "icon": "fa-wallet",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli dompet baru.",
+      "kekurangan": "Bikin panik, sering hilang, dan bikin tidak bisa bayar."
+    },
+    {
+      "id": 70,
+      "nama": "Kunci Motor",
+      "arti": "Sering nyangkut di lubang, lupa dicabut.",
+      "icon": "fa-key",
+      "kelebihan": "Mengajarkan pentingnya memeriksa barang, bikin lebih teliti, dan kadang bikin beli kunci baru.",
+      "kekurangan": "Bikin panik, sering hilang, dan bikin motor tidak bisa dipakai."
+    },
+    {
+      "id": 71,
+      "nama": "Bensin Tipis",
+      "arti": "Selalu mepet, baru sadar saat di tengah jalan.",
+      "icon": "fa-gas-pump",
+      "kelebihan": "Mengajarkan pentingnya cek bensin, bikin lebih teliti, dan kadang bikin hemat.",
+      "kekurangan": "Bikin panik, sering mogok, dan bikin telat."
+    },
+    {
+      "id": 72,
+      "nama": "Ban Bocor",
+      "arti": "Kempes tepat saat mau berangkat kerja.",
+      "icon": "fa-car",
+      "kelebihan": "Mengajarkan pentingnya cek kendaraan, bikin lebih teliti, dan kadang bikin beli ban baru.",
+      "kekurangan": "Bikin panik, sering mogok, dan bikin telat."
+    },
+    {
+      "id": 73,
+      "nama": "Macet Pagi",
+      "arti": "Selalu datang saat kita sudah telat.",
+      "icon": "fa-car",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai waktu, dan kadang bikin dengerin lagu.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin stres."
+    },
+    {
+      "id": 74,
+      "nama": "Lampu Merah",
+      "arti": "Merah terus, bikin perjalanan terasa lama.",
+      "icon": "fa-traffic-light",
+      "kelebihan": "Mengajarkan sabar, bikin lebih hati-hati, dan kadang bikin istirahat.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin stres."
+    },
+    {
+      "id": 75,
+      "nama": "Parkiran Penuh",
+      "arti": "Selalu penuh saat kita buru-buru.",
+      "icon": "fa-square-parking",
+      "kelebihan": "Mengajarkan sabar, bikin lebih kreatif cari tempat, dan kadang bikin jalan kaki.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin stres."
+    },
+    {
+      "id": 76,
+      "nama": "Antrian Panjang",
+      "arti": "Selalu panjang saat kita paling tidak sabar.",
+      "icon": "fa-users",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai waktu, dan kadang bikin kenalan baru.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin stres."
+    },
+    {
+      "id": 77,
+      "nama": "Kasir Lambat",
+      "arti": "Selalu lambat saat kita mau cepat pulang.",
+      "icon": "fa-cash-register",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai waktu, dan kadang bikin hemat.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin stres."
+    },
+        {
+      "id": 78,
+      "nama": "Uang Kembalian",
+      "arti": "Sering lupa dihitung, baru sadar di rumah.",
+      "icon": "fa-coins",
+      "kelebihan": "Mengajarkan pentingnya teliti soal uang, bikin lebih hati-hati belanja, dan kadang bikin rezeki nomplok.",
+      "kekurangan": "Bikin kesal, sering rugi, dan bikin menyesal setelah sampai rumah."
+    },
+    {
+      "id": 79,
+      "nama": "Struk Belanja",
+      "arti": "Selalu menumpuk di dompet, bikin dompet gembung.",
+      "icon": "fa-receipt",
+      "kelebihan": "Mengajarkan pentingnya mencatat pengeluaran, bikin lebih bijak belanja, dan kadang bikin nostalgia.",
+      "kekurangan": "Bikin dompet gembung, bikin berantakan, dan sering lupa dibuang."
+    },
+    {
+      "id": 80,
+      "nama": "Koin Receh",
+      "arti": "Selalu ada di saku, tapi tidak pernah dipakai.",
+      "icon": "fa-coins",
+      "kelebihan": "Mengajarkan pentingnya menabung, bikin lebih menghargai uang kecil, dan kadang bikin rezeki.",
+      "kekurangan": "Bikin berat saku, sering hilang, dan tidak berguna saat darurat."
+    },
+    {
+      "id": 81,
+      "nama": "Kartu Member",
+      "arti": "Selalu dibawa, tapi jarang dipakai.",
+      "icon": "fa-id-card",
+      "kelebihan": "Mengajarkan pentingnya memanfaatkan promo, bikin lebih hemat, dan kadang bikin dapat diskon.",
+      "kekurangan": "Sering lupa dipakai, bikin dompet gembung, dan kadang kadaluwarsa."
+    },
+    {
+      "id": 82,
+      "nama": "Voucher Kedaluwarsa",
+      "arti": "Baru ingat dipakai setelah tanggalnya lewat.",
+      "icon": "fa-ticket",
+      "kelebihan": "Mengajarkan pentingnya cek tanggal, bikin lebih teliti, dan kadang bikin kapok.",
+      "kekurangan": "Bikin kesal, bikin rugi, dan bikin menyesal."
+    },
+    {
+      "id": 83,
+      "nama": "Diskon Palsu",
+      "arti": "Kelihatan murah, ternyata harga normal.",
+      "icon": "fa-tag",
+      "kelebihan": "Mengajarkan pentingnya cek harga, bikin lebih teliti, dan kadang bikin hemat.",
+      "kekurangan": "Bikin kesal, bikin rugi, dan bikin menyesal."
+    },
+    {
+      "id": 84,
+      "nama": "Keranjang Online",
+      "arti": "Selalu penuh barang, tapi jarang checkout.",
+      "icon": "fa-cart-shopping",
+      "kelebihan": "Mengajarkan pentingnya menahan diri, bikin lebih bijak belanja, dan kadang bikin hemat.",
+      "kekurangan": "Bikin penasaran, bikin dompet tipis kalau checkout, dan bikin menyesal."
+    },
+    {
+      "id": 85,
+      "nama": "Paket Belum Datang",
+      "arti": "Selalu ditunggu, datang saat sudah lupa.",
+      "icon": "fa-box",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai waktu, dan kadang bikin kejutan.",
+      "kekurangan": "Bikin penasaran, bikin kesal, dan bikin menyesal."
+    },
+    {
+      "id": 86,
+      "nama": "Notifikasi Malam",
+      "arti": "Selalu bunyi saat mau tidur.",
+      "icon": "fa-bell",
+      "kelebihan": "Mengajarkan pentingnya mematikan notifikasi, bikin lebih tenang, dan kadang bikin bangun.",
+      "kekurangan": "Bikin kesal, bikin tidak bisa tidur, dan bikin penasaran."
+    },
+    {
+      "id": 87,
+      "nama": "Baterai Lowbat",
+      "arti": "Selalu habis saat sedang asyik main HP.",
+      "icon": "fa-battery-empty",
+      "kelebihan": "Mengajarkan pentingnya mengisi ulang energi, bikin lebih bijak pakai HP, dan kadang bikin istirahat.",
+      "kekurangan": "Bikin panik, bikin tidak bisa main HP, dan bikin kesal."
+    },
+    {
+      "id": 88,
+      "nama": "Sinyal Jelek",
+      "arti": "Selalu hilang saat video call penting.",
+      "icon": "fa-signal",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai koneksi cepat, dan kadang bikin istirahat.",
+      "kekurangan": "Bikin kesal, bikin video call terputus, dan bikin stres."
+    },
+    {
+      "id": 89,
+      "nama": "Suara Terputus",
+      "arti": "Selalu putus-putus saat bicara penting.",
+      "icon": "fa-phone-slash",
+      "kelebihan": "Mengajarkan sabar, bikin lebih menghargai komunikasi lancar, dan kadang bikin istirahat.",
+      "kekurangan": "Bikin kesal, bikin salah paham, dan bikin stres."
+    },
+    {
+      "id": 90,
+      "nama": "Pesan Terkirim",
+      "arti": "Selalu terkirim ke orang yang salah.",
+      "icon": "fa-paper-plane",
+      "kelebihan": "Mengajarkan pentingnya teliti, bikin lebih hati-hati, dan kadang bikin ketawa.",
+      "kekurangan": "Bikin malu, bikin kesal, dan bikin menyesal."
+    },
+    {
+      "id": 91,
+      "nama": "Typo Fatal",
+      "arti": "Selalu bikin salah ketik saat chat penting.",
+      "icon": "fa-keyboard",
+      "kelebihan": "Mengajarkan pentingnya teliti, bikin lebih hati-hati, dan kadang bikin ketawa.",
+      "kekurangan": "Bikin malu, bikin salah paham, dan bikin menyesal."
+    },
+    {
+      "id": 92,
+      "nama": "Fitur Baru",
+      "arti": "Selalu bikin bingung saat pertama kali dipakai.",
+      "icon": "fa-star",
+      "kelebihan": "Mengajarkan pentingnya belajar, bikin lebih adaptif, dan kadang bikin penasaran.",
+      "kekurangan": "Bikin bingung, bikin kesal, dan bikin menyesal."
+    },
+    {
+      "id": 93,
+      "nama": "Update Aplikasi",
+      "arti": "Selalu minta update saat sedang buru-buru.",
+      "icon": "fa-arrows-rotate",
+      "kelebihan": "Mengajarkan pentingnya update, bikin lebih teliti, dan kadang bikin aplikasi lebih cepat.",
+      "kekurangan": "Bikin kesal, bikin telat, dan bikin menyesal."
+    },
+    {
+      "id": 94,
+      "nama": "Memori Penuh",
+      "arti": "Selalu penuh saat mau simpan foto penting.",
+      "icon": "fa-hard-drive",
+      "kelebihan": "Mengajarkan pentingnya hapus file, bikin lebih teliti, dan kadang bikin hemat.",
+      "kekurangan": "Bikin kesal, bikin tidak bisa simpan foto, dan bikin menyesal."
+    },
+    {
+      "id": 95,
+      "nama": "Foto Blur",
+      "arti": "Selalu blur saat momen penting.",
+      "icon": "fa-camera",
+      "kelebihan": "Mengajarkan pentingnya stabil, bikin lebih teliti, dan kadang bikin foto lebih estetik.",
+      "kekurangan": "Bikin kesal, bikin menyesal, dan bikin tidak bisa kenang."
+    },
+    {
+      "id": 96,
+      "nama": "Selfie Kurang",
+      "arti": "Selalu kurang satu foto, bikin ulang terus.",
+      "icon": "fa-camera",
+      "kelebihan": "Mengajarkan pentingnya bersyukur, bikin lebih percaya diri, dan kadang bikin foto lebih bagus.",
+      "kekurangan": "Bikin kesal, bikin capek, dan bikin menyesal."
+    },
+    {
+      "id": 97,
+      "nama": "Filter Lucu",
+      "arti": "Selalu bikin foto terlihat lebih baik dari aslinya.",
+      "icon": "fa-wand-magic-sparkles",
+      "kelebihan": "Bikin foto lebih menarik, bikin lebih percaya diri, dan kadang bikin ketawa.",
+      "kekurangan": "Bikin tidak realistis, bikin menyesal, dan bikin malu."
+    },
+    {
+      "id": 98,
+      "nama": "Lagu Viral",
+      "arti": "Selalu terngiang di kepala seharian.",
+      "icon": "fa-music",
+      "kelebihan": "Bikin lebih semangat, bikin lebih ceria, dan kadang bikin hafal.",
+      "kekurangan": "Bikin kesal, bikin tidak bisa fokus, dan bikin menyesal."
+    },
+    {
+      "id": 99,
+      "nama": "Film Favorit",
+      "arti": "Selalu ditonton ulang, walau sudah hafal dialognya.",
+      "icon": "fa-film",
+      "kelebihan": "Bikin lebih santai, bikin lebih ceria, dan kadang bikin nostalgia.",
+      "kekurangan": "Bikin lupa waktu, bikin malas, dan bikin menyesal."
+    },
+    {
+      "id": 100,
+      "nama": "Tidur Cepat",
+      "arti": "Selalu berhasil tidur nyenyak, meski besok ada ujian.",
+      "icon": "fa-bed",
+      "kelebihan": "Bikin lebih segar, bikin lebih tenang, dan kadang bikin mimpi indah.",
+      "kekurangan": "Bikin lupa belajar, bikin telat, dan bikin menyesal."
+    }
+  ]
+}
